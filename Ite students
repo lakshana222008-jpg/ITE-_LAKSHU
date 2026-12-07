@@ -1,0 +1,16 @@
+HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+
+    <h1>Welcome!</h1>
+    <p>My name is Lakshana.</p>
+    <h2>About Me</h2>
+    <p>I am a student.</p>
+
+</body>
+</html>
